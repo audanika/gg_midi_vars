@@ -1,0 +1,14 @@
+{
+  // The identity of this repo. The DNA layers mark these variables as
+  // mustOverride, so every repo sets them itself.
+  "dnaCompany": "Audanika",
+  "dnaCopyrightHolder": "Audanika. All Rights Reserved.",
+  "dnaGitOrg": "audanika",
+  "dnaJiraPrefix": "AUD",
+
+  // Spelled out instead of derived from dnaGitOrg, so the casing stays.
+  "dnaGitOrgUrl": "https://github.com/audanika",
+
+  // The job name of the quick check workflow.
+  "dnaGitQuickCheckPipelineName": "Quick Check"
+}
